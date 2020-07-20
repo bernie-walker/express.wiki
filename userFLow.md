@@ -1,1 +1,6 @@
 ![home page](images/express-userFLow-home.png)
+![Game Flow](images/express-userFLow-dashboard.png)
+![Game Flow](images/express-userFLow-editor.png)
+![Game Flow](images/express-userFLow-optionDropDown.png)
+![Game Flow](images/express-userFLow-viewBlog&userProfile.png)
+![](images/express-userFLow-home.png)
