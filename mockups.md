@@ -1,5 +1,11 @@
 ![Landing Page](mockups/landingPage.png)
+
+***
+
 ![Sign Up](mockups/signUp.png)
+
+***
+
 ![Sign In](mockups/signIn.png)
 ![Github Authorization](mockups/githubAuthorization.png)
 ![Dashboard](mockups/dashBoard.png)
