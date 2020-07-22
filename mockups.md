@@ -1,68 +1,69 @@
-###Landing Page
+### Landing Page
+
 ![Landing Page](mockups/landingPage.png)
 
 ---
 
-###Sign In
+### Sign In
 
 ![Sign In](mockups/signIn.png)
 
 ---
 
-###Github Authorization
+### Github Authorization
 
 ![Github Authorization](mockups/githubAuthorization.png)
 
 ---
 
-###Dashboard
+### Dashboard
 
 ![Dashboard](mockups/dashBoard.png)
 
 ---
 
-###Search
+### Search
 
 ![Search](mockups/search.png)
 
 ---
 
-###Profile
+### Profile
 
 ![Profile](mockups/profile.png)
 
 ---
 
-###Your Stories Draft
+### Your Stories Draft
 
 ![Your Stories Draft](mockups/yourStoryDraft.png)
 
 ---
 
-###Your Stories Published
+### Your Stories Published
 
 ![Your Stories Published](mockups/yourStoryPublished.png)
 
 ---
 
-###New Story
+### New Story
 
 ![New Story](mockups/newStory.png)
 
 ---
 
-###Publish
+### Publish
 
 ![Publish](mockups/publishStory.png)
 
 ---
 
-###Profile Icon
+### Profile Icon
 
 ![Profile Icon](mockups/newStoryProfile.png)
 
 ---
 
-###Blog
+### Blog
 
 ![Blog](mockups/blog.png)
