@@ -2,10 +2,6 @@
 
 ---
 
-![Sign Up](mockups/signUp.png)
-
----
-
 ![Sign In](mockups/signIn.png)
 
 ---
