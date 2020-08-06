@@ -16,7 +16,7 @@
 > - author-name 
 > - anchors(should have an underline in blog page and editor)
 > - date
-> - empty message
+> - empty-message
 > - meta-section(author or commenter name, date of action, profile avatar)
 
 - **Creating a new model _Story_**
