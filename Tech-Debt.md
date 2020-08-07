@@ -26,9 +26,6 @@
 - **Modifying image validation**
 > moving image validation using _mimetype_ to **multer**'s **filter** method and injecting the file extension in req upfront 
 
-- **Changing to different font-family**
-> Changing to **Epilogue** font-family and using variants of it in different page
-
 - **Migrating to cloudinary**
 > Use **cloudinary** to store images instead of local fs
 
