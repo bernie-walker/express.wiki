@@ -38,3 +38,8 @@
 - **DB migration**
 > Migrating to **PostgressSQL**
 
+- **Creating a separate route**
+> creating a separate **route** in the app for user specific endpoints
+
+- **Refactoring tests**
+> Removing redundant data setup. Setting up test data in each it block, could be moved to a before or a beforeEach hook in some places
